@@ -145,6 +145,11 @@ interpolations, embedded durations, and financial terminology.
   punctuation (`"..."`, never `«...»`). `_many` plural forms are required
   because Portuguese has a CLDR `many` category. Intended for continued
   community review.
+- **Dutch (`nl`)**: community contribution, AI-drafted, full coverage of all
+  namespaces against the English source keys. Uses the informal `je`, sentence
+  case, and one term per concept (`transactie`, `positie`, `bezitting`,
+  `kostprijs`, `herbalanceren`, `inleg`), enforced by `dutch.test.ts`. Country
+  names follow CLDR. Intended for continued community review.
 - **Traditional Chinese (`zh-Hant`)**: contributed in PR #1566, machine-seeded
   from the English source and reviewed for Taiwan financial terminology by a
   native speaker; intended for continued community review.

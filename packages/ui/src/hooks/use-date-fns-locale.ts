@@ -10,6 +10,7 @@ import { fr } from "date-fns/locale/fr";
 import { frCA } from "date-fns/locale/fr-CA";
 import { ja } from "date-fns/locale/ja";
 import { ko } from "date-fns/locale/ko";
+import { nl } from "date-fns/locale/nl";
 import { pt } from "date-fns/locale/pt";
 import { ptBR } from "date-fns/locale/pt-BR";
 import { ro } from "date-fns/locale/ro";
@@ -30,6 +31,7 @@ const DATE_FNS_LOCALES: Record<string, Locale> = {
   "zh-CN": zhCN,
   "ja-JP": ja,
   "ko-KR": ko,
+  "nl-NL": nl,
 };
 
 const LANGUAGE_LOCALES: Record<string, Locale> = {
@@ -43,6 +45,7 @@ const LANGUAGE_LOCALES: Record<string, Locale> = {
   zh: zhCN,
   ja,
   ko,
+  nl,
 };
 
 const REGION_LOCALES: Record<string, Locale> = {
@@ -60,6 +63,7 @@ const REGION_LOCALES: Record<string, Locale> = {
   CN: zhCN,
   JP: ja,
   KR: ko,
+  NL: nl,
 };
 
 const generatedLocales = new Map<string, Locale>();

@@ -1,0 +1,84 @@
+{
+  "buttons": {
+    "continue": "Doorgaan",
+    "subscribeConnect": "Abonneren en verbinden",
+    "getStarted": "Aan de slag"
+  },
+  "steps": {
+    "chooseMode": {
+      "subtitle": "Twee manieren om je portefeuille te volgen.",
+      "holdings": {
+        "title": "Posities",
+        "subtitle": "Waarde volgen",
+        "badge": "Het best als je er weinig werk aan wilt hebben.",
+        "features": {
+          "netWorth": "Nettovermogen en verdeling",
+          "unrealizedPnl": "Waarde en ongerealiseerde W/V",
+          "priceBased": "Prestaties op basis van koersen",
+          "fastSetup": "Snel en eenvoudig ingesteld"
+        },
+        "limit": "Beperking: rendementen komen uit je momentopnamen, dus er is geen geldgewogen rendement (MWR).",
+        "note": "Let op: je moet je posities zelf bijhouden."
+      },
+      "transactions": {
+        "title": "Transacties",
+        "subtitle": "Prestaties volgen",
+        "badge": "Het best voor volledige prestatieanalyse.",
+        "features": {
+          "totalReturn": "Totaalrendement door de tijd",
+          "attribution": "Herkomst van winst en kasstromen",
+          "completeView": "Meest volledige beeld van je prestaties",
+          "brokerSync": "Het best met brokersynchronisatie of CSV-import"
+        },
+        "limit": "Beperking: je moet alle transacties bijhouden.",
+        "note": "Let op: dit gaat automatisch als je synchroniseert met een broker."
+      },
+      "footnote": "Je kunt per rekening een andere methode gebruiken.",
+      "learnMore": "Meer informatie"
+    },
+    "preferences": {
+      "subtitle": "Nog een paar voorkeuren om te beginnen",
+      "currencyLabel": "Valuta",
+      "timezoneLabel": "Tijdzone",
+      "other": "Overig",
+      "selectCurrency": "Valuta selecteren",
+      "selectTimezone": "Tijdzone selecteren",
+      "searchCurrenciesPlaceholder": "Valuta's zoeken...",
+      "searchTimezonesPlaceholder": "Tijdzones zoeken...",
+      "noCurrenciesFound": "Geen valuta's gevonden",
+      "noTimezonesFound": "Geen tijdzones gevonden",
+      "currencyRequired": "Selecteer een basisvaluta.",
+      "timezoneRequired": "Selecteer een tijdzone.",
+      "languageLabel": "Taal",
+      "formattingRegionLabel": "Regio en notatie",
+      "searchRegionsPlaceholder": "Regio's zoeken...",
+      "noRegionsFound": "Geen regio's gevonden",
+      "searchLanguagesPlaceholder": "Talen zoeken...",
+      "noLanguagesFound": "Geen talen gevonden"
+    }
+  },
+  "appearance": {
+    "subtitle": "Pas de app aan je wensen aan",
+    "changeLater": "Je kunt dit altijd wijzigen bij Instellingen."
+  },
+  "connect": {
+    "optional": "Optioneel",
+    "title": "Wealthfolio Connect",
+    "subtitle": "Synchroniseer automatisch met je brokers terwijl je gegevens privé blijven.",
+    "learnMore": "Meer informatie over Connect",
+    "features": {
+      "brokerageSync": {
+        "title": "Brokersynchronisatie",
+        "description": "Synchroniseer je rekeningen en transacties automatisch naar je lokale database."
+      },
+      "deviceSync": {
+        "title": "Apparaatsynchronisatie",
+        "description": "Houd je database op al je apparaten gelijk met end-to-end versleuteling."
+      },
+      "householdView": {
+        "title": "Huishoudweergave",
+        "description": "Deel gekozen rekeningen met je gezin en bekijk alles samen in één overzicht."
+      }
+    }
+  }
+}

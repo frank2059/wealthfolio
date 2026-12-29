@@ -14,6 +14,7 @@ export const SUPPORTED_LOCALES = [
   { code: "ja", label: "日本語" },
   { code: "ko", label: "한국어" },
   { code: "it", label: "Italiano" },
+  { code: "nl", label: "Nederlands" },
   { code: "ar", label: "العربية" },
 ] as const;
 

@@ -1,0 +1,456 @@
+{
+  "diagnostics": {
+    "invalid_symbol_or_provider": {
+      "title": "Probleem met symbool of aanbieder",
+      "explanation": "Voor deze bezittingen is nog nooit een koers ontvangen. Meestal is het symbool dan onbekend of heeft de ingestelde aanbieder er geen koers van. Controleer het symbool en de aanbieder bij de instellingen voor Marktgegevens."
+    },
+    "quote_sync_failed": {
+      "title": "Synchroniseren van koersen mislukt",
+      "explanation": "De koersen van deze bezittingen konden niet worden gesynchroniseerd. Dit kan een tijdelijk probleem bij de aanbieder zijn, of het symbool of de aanbieder klopt niet."
+    },
+    "preferred_provider_turned_off": {
+      "title": "{{provider}} staat uit",
+      "explanation": "Het synchroniseren van de koers is mislukt. De voorkeursaanbieder {{provider}} staat nu uit. Zet die aan onder Aanbieder toevoegen bij de instellingen voor Marktgegevens en probeer het opnieuw."
+    },
+    "price_missing_manual_valuation": {
+      "title": "Handmatige waardering ontbreekt",
+      "explanation": "Dit zijn handmatige of eigen posities zonder ingevoerde waardering. De marktwaarde is pas te bepalen als je een koers toevoegt."
+    },
+    "price_missing_market_quote": {
+      "title": "Geen marktkoers",
+      "explanation": "Van deze posities is geen marktkoers bekend. Tot die er is, wordt een positie gewaardeerd op de kostprijs. Een optiecontract, een positie zonder kostprijs of een positie waarvan de kostprijs geen wisselkoers heeft, telt niet mee. Mogelijk is het symbool onbekend of heeft de aanbieder geen gegevens."
+    },
+    "stale_market_quote_outdated": {
+      "title": "Verouderde koers",
+      "explanation": "Deze koersen zijn meerdere dagen oud. De portefeuillewaarde van deze posities kan onnauwkeurig zijn totdat ze zijn vernieuwd."
+    },
+    "stale_market_quote_warning": {
+      "title": "Koers moet worden bijgewerkt",
+      "explanation": "Deze koersen zijn al even niet vernieuwd. De portefeuillewaarde van deze posities kan gaan afwijken totdat ze zijn gesynchroniseerd."
+    },
+    "stale_manual_valuation": {
+      "title": "Waardering niet bijgewerkt",
+      "explanation": "Deze waarden zijn met de hand ingevoerd en al meer dan {{days}} dagen niet bijgewerkt. Je nettovermogen klopt daardoor mogelijk niet met wat ze nu waard zijn."
+    },
+    "fx_missing_rate": {
+      "title": "Wisselkoers ontbreekt",
+      "explanation": "Voor deze valutaparen is geen wisselkoers bekend. Posities in die valuta's kunnen daardoor niet naar je basisvaluta worden omgerekend."
+    },
+    "stale_fx_rate_outdated": {
+      "title": "Verouderde wisselkoers",
+      "explanation": "Deze wisselkoersen zijn verouderd. De omrekening van deze posities kan daardoor onnauwkeurig zijn."
+    },
+    "stale_fx_rate_warning": {
+      "title": "Wisselkoers moet worden bijgewerkt",
+      "explanation": "Deze wisselkoersen zijn al even niet vernieuwd. De omrekening van deze posities kan gaan afwijken totdat ze zijn bijgewerkt."
+    },
+    "missing_asset_class": {
+      "title": "Activaklasse ontbreekt",
+      "explanation": "Aan deze posities is geen activaklasse toegewezen. Verdelingsgrafieken en analyses zijn daardoor onvolledig."
+    },
+    "missing_sector": {
+      "title": "Sector ontbreekt",
+      "explanation": "Aan deze posities is geen sector toegewezen. Verdelingsgrafieken en analyses zijn daardoor onvolledig."
+    },
+    "missing_country": {
+      "title": "Land ontbreekt",
+      "explanation": "Aan deze posities is geen land toegewezen. Verdelingsgrafieken en analyses zijn daardoor onvolledig."
+    },
+    "missing_classification": {
+      "title": "Classificatie ontbreekt",
+      "explanation": "Aan deze posities is geen classificatie toegewezen. Verdelingsgrafieken en analyses zijn daardoor onvolledig."
+    },
+    "legacy_classification_migration": {
+      "title": "Oude classificatiegegevens",
+      "explanation": "Deze bezittingen gebruiken nog de vorige velden voor sector en land. Zet ze over naar het nieuwe systeem van indelingen, zodat de verdeling overal klopt."
+    },
+    "invalid_transfer_group": {
+      "title": "Overboeking controleren",
+      "explanation": "Van deze overboeking ontbreekt de andere kant. Koppel de twee transacties als het geld tussen je eigen rekeningen ging, of markeer de overboeking als extern als er geld in of uit je portefeuille ging."
+    },
+    "option_expiry_without_contract": {
+      "title": "Expiraties om te koppelen",
+      "explanation": "Elke regel toont het contract waar de expiratie naartoe gaat en de eenheden die daardoor vervallen. Open een regel zonder contract om het zelf te kiezen."
+    },
+    "invalid_activity_date": {
+      "title": "Waarom deze transacties zijn overgeslagen",
+      "explanation": "De bestaande portefeuillehistorie van de rekening blijft ongewijzigd totdat deze brontransacties zijn gecorrigeerd."
+    },
+    "invalid_holdings_date_malformed": {
+      "title": "Waarom deze positie-invoer is overgeslagen",
+      "explanation": "De opgeslagen datum van deze positie-invoer is ongeldig. De invoer kan daarom niet worden meegenomen in de berekening van posities en waarderingen."
+    },
+    "invalid_holdings_date_unsupported": {
+      "title": "Waarom deze positie-invoer is overgeslagen",
+      "explanation": "Deze positie-invoer valt buiten het ondersteunde bereik van de portefeuillehistorie. De invoer telt daarom niet mee in de berekening van posities en waarderingen."
+    },
+    "cash_account_went_negative": {
+      "title": "Saldo kwam onder nul",
+      "explanation": "Dit kan een gewone roodstand zijn. Zo niet, voeg dan de ontbrekende storting of overboeking toe, met een datum op of vóór deze dag."
+    },
+    "cash_went_negative": {
+      "title": "Cash kwam onder nul",
+      "explanation": "Een aankoop of opname gebruikte meer cash dan er op de rekening stond. De rendementen van deze rekening kunnen daardoor onjuist zijn. Voeg de storting of inkomende overboeking toe waarmee dit is betaald, met een datum op of vóór deze dag."
+    },
+    "holdings_went_negative": {
+      "title": "Posities kwamen onder nul",
+      "explanation": "Een verkoop of uitgaande overboeking heeft geen bijbehorende aankoop, waardoor de rekening een negatieve positie heeft. Voeg de ontbrekende aankoop of inkomende overboeking toe, met een datum op of vóór deze dag."
+    },
+    "cash_and_holdings_went_negative": {
+      "title": "Cash en posities kwamen onder nul",
+      "explanation": "Transacties op of vóór deze dag gebruikten cash en aandelen die niet op de rekening stonden. Voeg de ontbrekende stortingen, aankopen of overboekingen toe, met een datum op of vóór deze dag."
+    },
+    "transfer_date_needs_review": {
+      "title": "Overboeking controleren",
+      "explanation": "Controleer de overboekingen op deze datum. Koppel de twee transacties als het geld tussen je eigen rekeningen ging, of markeer de overboeking als extern als er geld in of uit je portefeuille ging."
+    },
+    "valuation_missing_market_quote": {
+      "title": "Geen koers om te gebruiken",
+      "explanation": "Er is geen koers om te gebruiken op of vóór deze datums, en koersen van 0 tellen niet mee. Het symbool kan onjuist zijn, of de koers is te klein om door de aanbieder te worden doorgegeven. Op die datums wordt deze positie zo mogelijk gewaardeerd op de kostprijs. De positie telt niet mee als het een optie is, of als er geen kostprijs of geen wisselkoers daarvoor is. Controleer het symbool en haal de koersen opnieuw op via de pagina van de bezitting. Helpt dat niet, schakel dan over naar handmatige koersen en voeg een koers toe."
+    },
+    "valuation_missing_manual_valuation": {
+      "title": "Geen koers om te gebruiken",
+      "explanation": "Er is geen koers om te gebruiken op of vóór deze datums, en koersen van 0 tellen niet mee. Op die datums wordt deze positie zo mogelijk gewaardeerd op de kostprijs. De positie telt niet mee als het een optie is, of als er geen kostprijs of geen wisselkoers daarvoor is. Voeg een koers boven 0 toe voor de eerste betrokken datum of een eerdere."
+    },
+    "valuation_missing_fx_rate": {
+      "title": "Geen wisselkoers",
+      "explanation": "Er ontbreekt een wisselkoers, waardoor deze positie niet naar je basisvaluta kan worden omgerekend."
+    },
+    "unavailable_valuation": {
+      "title": "Rekeningwaarde ontbreekt",
+      "explanation": "Deze rekening kon op de betrokken datum niet worden gewaardeerd. Wealthfolio verbergt de rendementen over die periode in plaats van een misleidend cijfer te tonen."
+    },
+    "incomplete_valuation": {
+      "title": "Waarde van positie controleren",
+      "explanation": "Minstens één positie kon op de betrokken datum niet worden gewaardeerd. Voeg de ontbrekende koers of waarde toe om weer volledige rendementen te zien."
+    },
+    "incomplete_basis_activity": {
+      "title": "Aankoopprijs ontbreekt",
+      "explanation": "Deze transactie heeft geen koers, dus Wealthfolio kan niet berekenen wat je hebt betaald en wat je winst of verlies is. Voeg de prijs toe die je hebt betaald. Waren de aandelen gratis, leg ze dan vast als Overboeking in."
+    },
+    "incomplete_basis_snapshot": {
+      "title": "Kostprijs ontbreekt",
+      "explanation": "Deze positie heeft geen kostprijs, dus Wealthfolio kan geen winst of verlies berekenen. Vul bij de positie in wat je hebt betaald."
+    }
+  },
+  "issues": {
+    "price_manual_valuation_missing": {
+      "title_one": "Handmatige waardering ontbreekt voor {{symbol}}",
+      "title_other": "Handmatige waarderingen ontbreken voor {{count}} posities",
+      "message": "Handmatige of eigen posities hebben een handmatige waardering nodig voordat ze kunnen meetellen in de prestaties."
+    },
+    "price_manual_valuation_stale": {
+      "title_one": "Waardering niet bijgewerkt voor {{name}}",
+      "title_other": "Waarderingen niet bijgewerkt voor {{count}} bezittingen",
+      "message": "Sommige handmatig gewaardeerde bezittingen zijn al meer dan {{days}} dagen niet bijgewerkt. Je nettovermogen kan daardoor verouderd zijn."
+    },
+    "price_no_market_data": {
+      "title_one": "Geen marktgegevens voor {{symbol}}",
+      "title_other": "Geen marktgegevens voor {{count}} posities",
+      "message": "Voor sommige posities konden geen marktgegevens worden opgehaald. Dit kan komen door ongeldige symbolen of problemen bij de aanbieder. De waarde van je portefeuille kan daardoor onnauwkeurig zijn."
+    },
+    "price_stale_outdated": {
+      "title_one": "Verouderde koers voor {{count}} positie",
+      "title_other": "Verouderde koersen voor {{count}} posities",
+      "message": "De koersen van sommige posities zijn al meer dan 3 dagen niet bijgewerkt. De waarde van je portefeuille kan daardoor onnauwkeurig zijn."
+    },
+    "price_update_needed": {
+      "title_one": "Koers bijwerken voor {{count}} positie",
+      "title_other": "Koersen bijwerken voor {{count}} posities",
+      "message": "De koersen van sommige posities zijn al even niet bijgewerkt. Synchroniseer eventueel de koersen."
+    },
+    "fx_missing": {
+      "title_one": "Wisselkoers ontbreekt voor {{currency}}",
+      "title_other": "Wisselkoersen ontbreken voor {{count}} valuta's",
+      "message": "We kunnen sommige posities niet naar je basisvaluta omrekenen. Dit heeft invloed op de totale waarde van je portefeuille."
+    },
+    "fx_stale_error": {
+      "title_one": "Verouderde wisselkoers",
+      "title_other": "Verouderde wisselkoersen voor {{count}} valuta's",
+      "message": "Sommige wisselkoersen zijn al even niet bijgewerkt. De omrekening van valuta's kan onnauwkeurig zijn."
+    },
+    "fx_stale_warning": {
+      "title_one": "Wisselkoers moet worden bijgewerkt",
+      "title_other": "Wisselkoersen bijwerken voor {{count}} valuta's",
+      "message": "Sommige wisselkoersen zijn al even niet bijgewerkt. Vernieuw eventueel de wisselkoersen."
+    },
+    "classification_missing_category": {
+      "title_one": "{{count}} positie heeft een categorie nodig",
+      "title_other": "{{count}} posities hebben een categorie nodig",
+      "message": "Bij sommige posities is niets ingevuld voor {{taxonomy}}. Dit heeft invloed op je verdelingsgrafieken en analyses."
+    },
+    "classification_legacy_migration": {
+      "title_one": "{{count}} bezitting heeft oude classificatiegegevens",
+      "title_other": "{{count}} bezittingen hebben oude classificatiegegevens",
+      "message": "Sommige bezittingen hebben sector- en landgegevens in de oude indeling. Zet ze over naar het nieuwe systeem van indelingen om de verdeling beter te volgen."
+    },
+    "data_orphan_activity_account": {
+      "title_one": "Transactie verwijst naar een ontbrekende rekening",
+      "title_other": "{{count}} transacties verwijzen naar ontbrekende rekeningen",
+      "message": "Sommige transacties verwijzen naar rekeningen die niet meer bestaan. Dit kan rekenfouten veroorzaken."
+    },
+    "data_orphan_activity_asset": {
+      "title_one": "Transactie verwijst naar een ontbrekende bezitting",
+      "title_other": "{{count}} transacties verwijzen naar ontbrekende bezittingen",
+      "message": "Sommige transacties verwijzen naar bezittingen die niet meer bestaan. Dit kan rekenfouten veroorzaken."
+    },
+    "data_negative_position": {
+      "title_one": "Positie heeft een negatief aantal",
+      "title_other": "{{count}} posities hebben een negatief aantal",
+      "message": "Sommige posities hebben een negatief aantal. Meestal ontbreken er dan transacties of kloppen ze niet."
+    },
+    "data_legacy_classification": {
+      "title_one": "{{count}} bezitting heeft oude classificatiegegevens",
+      "title_other": "{{count}} bezittingen hebben oude classificatiegegevens",
+      "message": "Sommige bezittingen hebben oude sector- en landgegevens die naar het nieuwe classificatiesysteem kunnen worden overgezet."
+    },
+    "data_negative_account_balance": {
+      "title_one": "Rekening had een negatief saldo",
+      "title_other": "{{count}} rekeningen hadden een negatief saldo",
+      "message": "Een of meer beleggingsrekeningen hebben in hun historie negatieve cash of een negatieve totale waarde. De rendementen kunnen daardoor onjuist zijn. Meestal ontbreekt er een storting of inkomende overboeking vóór een aankoop, of een aankoop vóór een verkoop."
+    },
+    "data_negative_cash_balance": {
+      "title_one": "Geldrekening had een negatief saldo",
+      "title_other": "{{count}} geldrekeningen hadden een negatief saldo",
+      "message": "Een of meer geldrekeningen hebben in hun historie een negatief saldo. Dit kan een gewone roodstand zijn of een ontbrekende storting."
+    },
+    "data_missing_activity_currency": {
+      "title_one": "Transactie heeft geen valuta",
+      "title_other": "{{count}} transacties hebben geen valuta",
+      "message": "Sommige transacties zijn zonder valuta opgeslagen. Ze kunnen daardoor niet naar je basisvaluta worden omgerekend en de rekeningwaarden kunnen niet worden berekend. Open elke transactie en stel de valuta in, meestal die van de rekening zelf."
+    },
+    "data_missing_lot_disposal_for_sell": {
+      "title_one": "Verkoop zonder gekoppelde kostprijs",
+      "title_other": "{{count}} verkopen zonder gekoppelde kostprijs",
+      "message": "Een verkoop kon niet aan een aankooplot worden gekoppeld. De gerealiseerde winst of het verlies en de herkomst van het resultaat kunnen daardoor onvolledig zijn."
+    },
+    "data_missing_generated_valuation": {
+      "title_one": "Berekende waarderingshistorie is onvolledig",
+      "title_other": "Er ontbreken {{count}} berekende waarderingsregels",
+      "message": "Voor sommige datums met een momentopname van je posities ontbreken berekende waarderingsregels. Vul ontbrekende koersen, handmatige waarderingen of wisselkoersen aan en bouw daarna de historie van de rekening opnieuw op."
+    },
+    "data_incomplete_valuation_value": {
+      "title_one": "Een koers of waarde controleren",
+      "title_other": "{{count}} koersen of waarden controleren",
+      "message": "Voor sommige posities was er geen koers op dagen dat je ze bezat. Nullen tellen niet mee. Bij automatische koersen kan een 0 betekenen dat het symbool onjuist is of dat de koers te klein is om door de aanbieder te worden doorgegeven. Op die dagen worden deze posities gewaardeerd op hun kostprijs. Opties en posities zonder kostprijs of zonder wisselkoers daarvoor tellen niet mee, dus sommige rendementen kunnen onvolledig of niet beschikbaar zijn. Haal automatische koersen opnieuw op of voeg de ontbrekende koersen zelf toe."
+    },
+    "data_incomplete_valuation_basis": {
+      "title_one": "Kostprijsgegevens zijn onvolledig",
+      "title_other": "{{count}} posities hebben een onvolledige kostprijs",
+      "message": "Van sommige posities ontbreekt de kostprijs geheel of gedeeltelijk. De marktwaarde is nog te tonen, maar winst/verlies en rendement op de kostprijs zijn mogelijk niet beschikbaar totdat de bijbehorende transacties zijn gecorrigeerd."
+    },
+    "data_unknown_performance_flow_source": {
+      "title_one": "Onbekend of een kasstroom intern of extern is",
+      "title_other": "{{count}} waarderingsregels hebben een onbekend type overboeking",
+      "message": "Sommige berekende waarderingsregels bevatten een overboeking of kasstroom waarvan niet bekend is of die binnen je portefeuille valt. Controleer de overboekingen op de betrokken datums en markeer ze als extern of koppel ze aan de bijbehorende rekening."
+    },
+    "account_unconfigured": {
+      "title_one": "{{count}} rekening moet nog worden ingesteld",
+      "title_other": "{{count}} rekeningen moeten nog worden ingesteld",
+      "message_one": "Kies hoe je de rekening bijhoudt om gegevens te synchroniseren.",
+      "message_other": "Kies hoe je de rekeningen bijhoudt om gegevens te synchroniseren."
+    },
+    "account_timezone_missing": {
+      "title": "Tijdzone niet ingesteld",
+      "message": "Stel bij de algemene instellingen je tijdzone in, zodat datums kloppen met je regio."
+    },
+    "account_timezone_invalid": {
+      "title": "Ingestelde tijdzone is ongeldig",
+      "message": "De ingestelde tijdzone \"{{timezone}}\" is ongeldig. Pas die aan bij de algemene instellingen."
+    },
+    "account_timezone_mismatch": {
+      "title": "Tijdzones van browser en app verschillen",
+      "message": "De ingestelde tijdzone is \"{{configured}}\", maar die van de browser is \"{{browser}}\". Datums volgen de ingestelde tijdzone."
+    },
+    "quote_sync_error": {
+      "title_one": "Synchroniseren van koersen mislukt voor {{symbol}}",
+      "title_other": "Synchroniseren van koersen mislukt voor {{count}} bezittingen",
+      "message": "Het synchroniseren van de koersen van deze bezittingen is meerdere keren mislukt. Controleer de symbolen of de instellingen van de aanbieder."
+    },
+    "quote_sync_warning": {
+      "title_one": "Synchronisatieproblemen met {{symbol}}",
+      "title_other": "Synchronisatieproblemen met {{count}} bezittingen",
+      "message": "Het synchroniseren van koersen lukt bij sommige bezittingen niet goed. Dit lost zich mogelijk vanzelf op."
+    },
+    "quote_sync_provider_off": {
+      "title_one": "{{provider}} staat uit voor {{symbol}}",
+      "title_other": "{{provider}} staat uit voor {{count}} bezittingen",
+      "message": "Het synchroniseren van de koers is mislukt. De voorkeursaanbieder {{provider}} staat nu uit. Zet die aan onder Aanbieder toevoegen bij de instellingen voor Marktgegevens en probeer het opnieuw."
+    },
+    "transfer_incomplete": {
+      "title_one": "Onvolledige overboeking gevonden",
+      "title_other": "{{count}} onvolledige overboekingen gevonden",
+      "message": "Een overboeking is niet gekoppeld of de tegenboeking ontbreekt. De kasstroom is daarom als extern behandeld en kan het rendement vertekenen. Koppel de overboeking aan de bijbehorende transactie, of markeer die als extern als dat de bedoeling is."
+    },
+    "data_stale_projection": {
+      "title_one": "Rekeninghistorie is verouderd",
+      "title_other": "De historie van {{count}} rekeningen is verouderd",
+      "message": "Transacties, koersen of instellingen zijn gewijzigd nadat deze rekeninghistorie voor het laatst is berekend. Bouw de historie opnieuw op, zodat waarden en rendementen kloppen met de huidige gegevens."
+    },
+    "data_rejected_activity": {
+      "title_one": "Transactie kon niet worden verwerkt",
+      "title_other": "{{count}} transacties konden niet worden verwerkt",
+      "message": "Deze transacties kunnen niet worden verwerkt zoals ze zijn vastgelegd (bijvoorbeeld omdat hun valuta geen wisselkoers heeft, of omdat ze een shortpositie zouden openen of sluiten zonder dat dit is aangegeven). Ze tellen daarom niet mee in saldi, posities en rendementen. Controleer ze."
+    },
+    "data_oversold_activity": {
+      "title_one": "Transactie verkoopt meer dan er was",
+      "title_other": "{{count}} transacties verkopen meer dan er was",
+      "message": "Deze transacties verkopen of verplaatsen meer eenheden dan er op dat moment op de rekening stonden. Alleen de aanwezige eenheden zijn verwijderd en de rest heeft geen kostprijs. Controleer of er een aankoop of inkomende overboeking ontbreekt."
+    },
+    "data_missing_activity_amount": {
+      "title_one": "Transactie heeft geen bedrag",
+      "title_other": "{{count}} transacties hebben geen bedrag",
+      "message": "Deze transacties hebben geen bedrag en hebben het cashsaldo dus niet veranderd. Voeg het bedrag toe als er geld is bewogen."
+    },
+    "fx_conflicting_rates": {
+      "title_one": "Wisselkoersen voor {{from}} en {{to}} spreken elkaar tegen",
+      "title_other": "Wisselkoersen spreken elkaar tegen voor {{count}} valutaparen",
+      "message": "Voor dezelfde dagen zijn koersen in beide richtingen vastgelegd en die komen niet overeen. Elke richting wordt gebruikt zoals vastgelegd, dus heen en terug omrekenen geeft een ander bedrag. Corrigeer of verwijder de onjuiste koersen."
+    },
+    "option_expiry_without_contract": {
+      "title_one": "Expiratie van optie is niet aan het contract gekoppeld",
+      "title_other": "{{count}} expiraties van opties zijn niet aan hun contract gekoppeld",
+      "message": "Deze expiraties noemen het onderliggende aandeel in plaats van het optiecontract. Het contract blijft daardoor open en de winst of het verlies wordt niet vastgelegd. Koppel elke expiratie aan het contract dat is verlopen."
+    }
+  },
+  "page": {
+    "heading": "Gegevenscontrole",
+    "text": "Vind problemen in je gegevens en los ze op"
+  },
+  "severity": {
+    "info": "Info",
+    "warning": "Waarschuwing",
+    "error": "Fout",
+    "critical": "Kritiek"
+  },
+  "category": {
+    "prices": "Koersen",
+    "fxRates": "Wisselkoersen",
+    "categories": "Categorieën",
+    "data": "Gegevens",
+    "accounts": "Rekeningen",
+    "settings": "Instellingen"
+  },
+  "actions": {
+    "fix": "Oplossen",
+    "clear": "Wissen",
+    "sync_prices": "Koersen synchroniseren",
+    "fetch_fx": "Wisselkoersen ophalen",
+    "migrate_classifications": "Classificaties overzetten",
+    "migrate_legacy_classifications": "Overzetten starten",
+    "retry_sync": "Opnieuw synchroniseren",
+    "to_holdings": "Posities bekijken",
+    "to_activities": "Transacties bekijken",
+    "to_accounts": "Rekeningen bekijken",
+    "to_taxonomies": "Classificaties bekijken",
+    "to_market_data": "Marktgegevens bekijken",
+    "to_general_settings": "Algemene instellingen openen",
+    "to_connect": "Rekeningen instellen",
+    "review_transfers": "Overboekingen controleren",
+    "rebuild_account_history": "Historie opnieuw opbouwen",
+    "add_price": "Koers toevoegen",
+    "update_cost_basis": "Kostprijs bijwerken",
+    "update_value": "Waarde bijwerken",
+    "review_transaction": "Transactie controleren",
+    "review_entry": "Invoer controleren",
+    "match_option_expiry_contracts": "Gevonden contracten gebruiken",
+    "undo": "Ongedaan maken",
+    "restore": "Terugzetten"
+  },
+  "updatedAt": "Bijgewerkt {{time}}",
+  "healthy": {
+    "title": "Je gegevens zien er goed uit",
+    "description": "Geen problemen gevonden. De gegevens van je portefeuille zijn consistent en actueel."
+  },
+  "loadError": {
+    "title": "De status van je gegevens kon niet worden geladen",
+    "retry": "Opnieuw proberen"
+  },
+  "sheet": {
+    "pricesByInvestment": "Koersen per belegging",
+    "pricesByInvestmentHint": "Open een belegging om koersen opnieuw op te halen of toe te voegen.",
+    "priceHistoryNeedsReview": "Koershistorie controleren",
+    "missingTradingDay_one": "1 handelsdag ontbreekt: {{dates}}",
+    "missingTradingDay_other": "{{count}} handelsdagen ontbreken: {{dates}}",
+    "dateRange": "{{from}} tot {{to}}",
+    "priceIssueSummary": "{{diagnosticCount}} {{dateWord}} met een koersprobleem bij {{assetCount}} {{assetWord}}",
+    "priceDate_one": "datum",
+    "priceDate_other": "datums",
+    "investment_one": "belegging",
+    "investment_other": "beleggingen"
+  },
+  "detail": {
+    "categories": {
+      "priceStaleness": {
+        "label": "Verouderde koersen",
+        "description": "Marktkoersen zijn verouderd en moeten worden vernieuwd. Dit kan de waardering van je portefeuille minder nauwkeurig maken."
+      },
+      "fxIntegrity": {
+        "label": "Wisselkoersen",
+        "description": "Wisselkoersen voor het omrekenen van valuta's ontbreken of zijn verouderd. Dit kan berekeningen met meerdere valuta's beïnvloeden."
+      },
+      "classification": {
+        "label": "Classificatie",
+        "description": "Bezittingen hebben geen categorie of classificatie. Dit heeft invloed op uitsplitsingen en verdelingsanalyses."
+      },
+      "dataConsistency": {
+        "label": "Consistentie van gegevens",
+        "description": "De gegevens van je portefeuille bevatten tegenstrijdigheden. Rapportages of berekeningen kunnen daardoor onnauwkeurig zijn."
+      },
+      "accountConfiguration": {
+        "label": "Rekening instellen",
+        "description": "Sommige rekeningen moeten nog worden ingesteld voordat gegevens kunnen worden gesynchroniseerd. Kies hoe je ze bijhoudt om met importeren te beginnen."
+      },
+      "settingsConfiguration": {
+        "label": "Instellingen",
+        "description": "Sommige instellingen van de app vragen aandacht, zodat gegevens goed worden gelezen."
+      },
+      "timezoneMissing": {
+        "label": "Tijdzone-instellingen",
+        "description": "De tijdzone van de app is niet ingesteld. Tot je dat doet, kloppen getoonde datums mogelijk niet met je regio."
+      },
+      "timezoneInvalid": {
+        "label": "Tijdzone-instellingen",
+        "description": "De ingestelde tijdzone is ongeldig. Pas die aan bij de algemene instellingen, zodat datums weer kloppen."
+      },
+      "timezoneMismatch": {
+        "label": "Tijdzone-instellingen",
+        "description": "De tijdzone van je browser verschilt van de tijdzone die in de app is ingesteld. Datums in de portefeuille volgen de ingestelde tijdzone."
+      }
+    },
+    "affectedItems": "Betrokken items ({{count}})",
+    "impact": "Gevolgen",
+    "affectedItemsCount": "Betrokken items",
+    "portfolioImpact": "Effect op de portefeuille",
+    "details": "Details",
+    "aboutThisIssue": "Over dit probleem",
+    "dismiss": "Negeren",
+    "dismissConfirm": {
+      "title": "Dit probleem negeren?",
+      "message": "Hiermee verberg je het probleem in Gegevenscontrole. Het verschijnt opnieuw als de onderliggende gegevens veranderen.",
+      "pendingText": "Negeren..."
+    },
+    "affectedItems_one": "Betrokken item ({{count}})",
+    "affectedItems_other": "Betrokken items ({{count}})"
+  },
+  "activityReasons": {
+    "activity_id": "Transactie: {{id}}",
+    "missing_fx_rate": "Voor {{date}} is geen wisselkoers van {{from}} naar {{to}} beschikbaar.",
+    "close_buy_without_short_position": "Deze aankoop is gemarkeerd om een positie in {{asset}} te sluiten, maar er is geen shortpositie om te sluiten.",
+    "sell_short_intent_required": "Deze verkoop zou de shortpositie in {{asset}} vergroten. Markeer de transactie als shortverkoop.",
+    "conversion_insufficient_holdings": "Voor deze omwisseling zijn {{requested}} eenheden {{asset}} nodig, maar op de rekening staan er maar {{held}}.",
+    "conversion_currency_mismatch": "{{fromAsset}} staat in {{fromCurrency}} en {{toAsset}} in {{toCurrency}}. Bij een omwisseling moet de valuta gelijk blijven.",
+    "return_of_capital_amount_required": "Vul een bedrag in voor deze terugbetaling van kapitaal.",
+    "sell_without_position": "Er is geen positie in {{asset}} om te verkopen. Alleen het effect op de cash is verwerkt.",
+    "insufficient_quantity": "Deze transactie verwijdert {{requested}} eenheden {{asset}}, maar er waren er maar {{held}}. De overige {{excess}} eenheden hebben geen kostprijs.",
+    "missing_final_cash": "Deze geboekte transactie heeft geen definitief geldbedrag en heeft het cashsaldo dus niet veranderd.",
+    "option_expiry_not_option": "Deze expiratie noemt {{asset}}, maar dat is geen optiecontract. Er is dus niets veranderd. Koppel de expiratie aan het contract dat is verlopen."
+  },
+  "dismissed": {
+    "filter": "Genegeerd",
+    "note": "Je hebt dit probleem genegeerd. Het komt terug als de gegevens veranderen.",
+    "noOpenTitle": "Geen openstaande problemen",
+    "show_one": "{{count}} genegeerd probleem tonen",
+    "show_other": "{{count}} genegeerde problemen tonen"
+  }
+}

@@ -25,6 +25,7 @@ it.each([
   ["fr", "classe d'actifs", "classes d'actifs"],
   ["es", "clase de activos", "clases de activos"],
   ["it", "classe di attività", "classi di attività"],
+  ["nl", "activaklasse", "activaklassen"],
   ["pt", "classe de ativos", "classes de ativos"],
 ])("uses singular and general plural asset-class nouns in %s", async (locale, one, plural) => {
   const t = await translate(locale);
