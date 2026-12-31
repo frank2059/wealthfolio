@@ -136,5 +136,11 @@ describe("Dutch translations", () => {
     // "Start" is a button for the server and the first point of a period.
     expect(allStrings.get("settings:agentAccess.start")).toBe("Starten");
     expect(allStrings.get("ai:performance.start")).toBe("Begin");
+    // "Afsluiten" takes out a loan in Dutch, so closing one is marking it repaid.
+    expect(allStrings.get("asset:loanActions.close_loan")).toBe("Lening als afgelost markeren");
+    // A matured bond is past its date, which does not prove it was repaid.
+    expect(allStrings.get("asset:noQuote.matured")).toBe(
+      "De vervaldatum van de obligatie is verstreken",
+    );
   });
 });

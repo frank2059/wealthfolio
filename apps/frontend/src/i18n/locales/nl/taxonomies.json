@@ -79,7 +79,7 @@
       "CASH_BANK_DEPOSITS": "Banktegoeden",
       "CASH_TREASURY_BILLS": "Schatkistpapier",
       "CASH_MONEY_MARKET": "Geldmarkt",
-      "CASH_ULTRA_SHORT": "Ultrakorte looptijd",
+      "CASH_ULTRA_SHORT": "Ultrakorte duration",
       "CASH_STABLE_VALUE": "Stabiele waarde",
       "EQUITY_PUBLIC": "Beursgenoteerde aandelen",
       "EQUITY_PRIVATE": "Private equity",

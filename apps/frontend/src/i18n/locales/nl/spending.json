@@ -288,7 +288,7 @@
     "startDate": "Begindatum",
     "endDate": "Einddatum",
     "thisMonth": "Deze maand",
-    "mtdShort": "Mnd",
+    "mtdShort": "Deze mnd",
     "lastMonth": "Vorige maand",
     "prevShort": "Vorige",
     "viewingMonth": "Je bekijkt {{label}}, klik om te wijzigen",
