@@ -437,7 +437,7 @@
     "activity_id": "Transactie: {{id}}",
     "missing_fx_rate": "Voor {{date}} is geen wisselkoers van {{from}} naar {{to}} beschikbaar.",
     "close_buy_without_short_position": "Deze aankoop is gemarkeerd om een positie in {{asset}} te sluiten, maar er is geen shortpositie om te sluiten.",
-    "sell_short_intent_required": "Deze verkoop zou de shortpositie in {{asset}} vergroten. Markeer de transactie als shortverkoop.",
+    "sell_short_intent_required": "Deze verkoop zou de shortpositie in {{asset}} vergroten. Kies voor deze transactie ‘Short verkopen’.",
     "conversion_insufficient_holdings": "Voor deze omwisseling zijn {{requested}} eenheden {{asset}} nodig, maar op de rekening staan er maar {{held}}.",
     "conversion_currency_mismatch": "{{fromAsset}} staat in {{fromCurrency}} en {{toAsset}} in {{toCurrency}}. Bij een omwisseling moet de valuta gelijk blijven.",
     "return_of_capital_amount_required": "Vul een bedrag in voor deze terugbetaling van kapitaal.",

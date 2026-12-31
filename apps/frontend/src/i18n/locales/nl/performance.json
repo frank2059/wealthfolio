@@ -38,7 +38,7 @@
     "sold_at_gain": "Verkocht met winst",
     "sold_at_loss": "Verkocht met verlies",
     "proceeds": "Opbrengst",
-    "cost": "Kosten",
+    "cost": "Kostprijs",
     "gain": "Winst",
     "sales": "Verkopen",
     "sales_count": "Verkopen: {{number}}",

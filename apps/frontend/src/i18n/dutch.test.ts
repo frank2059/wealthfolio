@@ -118,5 +118,23 @@ describe("Dutch translations", () => {
     // "Rate" is an exchange rate in settings but a request to rate an add-on.
     expect(allStrings.get("settings:fx_col_rate")).toBe("Koers");
     expect(allStrings.get("settings:addon_card_rate")).toBe("Beoordelen");
+    // "Drawdown" pays out a pension fund, but is a price fall in performance.
+    expect(allStrings.get("goals:sidebar.income.drawdown")).toBe("Opname");
+    expect(allStrings.get("performance:metric.drawdown_short")).toBe("Daling");
+    // "Cost" is the cost basis of a sale, not the fees paid.
+    expect(allStrings.get("performance:realized.cost")).toBe("Kostprijs");
+    expect(allStrings.get("performance:attribution.fees")).toBe("Kosten");
+    // "Principal" is the repaid part of a payment, or what is still owed.
+    expect(allStrings.get("asset:loanExport.principal")).toBe("Aflossing");
+    expect(allStrings.get("asset:loanOverview.principal_to_repay")).toBe("Af te lossen hoofdsom");
+    // "Activity" lists sync runs in Connect and transactions elsewhere.
+    expect(allStrings.get("connect:page.noActivity")).toBe("Nog geen synchronisaties");
+    expect(allStrings.get("account:empty.no_activity_title")).toBe("Nog geen transacties");
+    // "Saved" is money put aside, or a change that was stored.
+    expect(allStrings.get("ai:spendingCards.saved")).toBe("Gespaard");
+    expect(allStrings.get("ai:spendingReview.saved")).toBe("Opgeslagen");
+    // "Start" is a button for the server and the first point of a period.
+    expect(allStrings.get("settings:agentAccess.start")).toBe("Starten");
+    expect(allStrings.get("ai:performance.start")).toBe("Begin");
   });
 });

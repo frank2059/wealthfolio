@@ -171,7 +171,7 @@
     "or": "Of",
     "paste": "Plakken",
     "connecting": "Verbinden…",
-    "connect": "Connect",
+    "connect": "Verbinden",
     "cameraOpenError": "De camera kon niet worden geopend. Probeer het opnieuw.",
     "cameraCloseError": "De camera kon niet worden gesloten. Probeer het opnieuw.",
     "cameraUnavailable": "Er is geen camera beschikbaar. Gebruik een echt apparaat om te scannen of vul hieronder de koppelcode in.",
@@ -286,7 +286,7 @@
   "wizard": {
     "progressLabel": "Voortgang van het instellen",
     "steps": {
-      "connect": "Connect",
+      "connect": "Verbinden",
       "transfer": "Overzetten",
       "download": "Downloaden",
       "apply": "Toepassen",

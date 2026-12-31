@@ -163,7 +163,7 @@
     "deleteTarget": "Doel verwijderen",
     "savedTarget": "Opgeslagen doel",
     "suggestedTargetName": "Doel voor {{name}}",
-    "customFallback": "Aangepast",
+    "customFallback": "eigen verdeling",
     "deleteDialogTitle": "Doel verwijderen?",
     "deleteDialogDescription": "Hiermee verwijder je “{{name}}” en alle bijbehorende doelgewichten definitief. Dit kun je niet ongedaan maken."
   },
